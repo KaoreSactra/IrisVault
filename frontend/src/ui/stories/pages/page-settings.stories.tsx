@@ -1,6 +1,7 @@
 import { Button, Card, Center, Group, SimpleGrid, Tabs } from '@mantine/core';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { FileArchiveIcon, FileIcon, FolderArchiveIcon, FolderIcon, FolderTreeIcon, GlobeIcon, PenOffIcon, RefreshCcwIcon, SaveIcon, ShieldOff } from 'lucide-react';
+import { FileArchiveIcon, FileIcon, FolderArchiveIcon, FolderIcon, FolderTreeIcon, GlobeIcon, PenOffIcon, RefreshCcwIcon, ShieldOff } from 'lucide-react';
+import { SaveIcon } from '../../icon/iris-icons';
 import { DataActionType } from '../../../data/sdk/model';
 import { UIActionsPanel } from '../../actions-panel/ui-actions-panel';
 import { UIGlobsInputItem } from '../../form/globs-input/ui-globs-input-item';

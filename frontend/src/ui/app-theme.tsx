@@ -1,3 +1,5 @@
+import '@fontsource-variable/nunito-sans';
+import '@fontsource/marcellus';
 import '@mantine/core/styles.css';
 import '@mantine/dropzone/styles.css';
 import './global.css';
@@ -16,7 +18,7 @@ export const AppTheme: React.FC<Omit<MantineProviderProps, 'theme' | 'cssVariabl
 >
   <ColorSchemeScript defaultColorScheme='dark' />
 
-  <LucideProvider>
+  <LucideProvider strokeWidth={1.7}>
     <ScrollbarWidthStyle />
 
     {children}

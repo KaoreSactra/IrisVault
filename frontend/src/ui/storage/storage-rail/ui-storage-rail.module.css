@@ -33,3 +33,23 @@
     border-color: var(--iris-pink);
     background-color: color-mix(in srgb, var(--iris-pink), transparent 86%);
 }
+
+/* the rail stays night in both color schemes; the extra attribute selectors outrank the panel colors */
+.ui-storage-rail nav[aria-label][class] {
+    color-scheme: dark;
+    color: #f5f1fb;
+    background-color: var(--iris-night);
+    border-color: #3b3466;
+
+    --mantine-color-text: #f5f1fb;
+    --mantine-color-dimmed: #bfb6d6;
+    --mantine-color-default: #1e1a3b;
+    --mantine-color-default-hover: #282349;
+    --mantine-color-default-color: #f5f1fb;
+    --mantine-color-default-border: #3b3466;
+    --iris-accent: var(--iris-lilac);
+    --iris-primary-fill: var(--iris-lilac);
+    --iris-on-primary: var(--iris-night);
+    --iris-glass-border: #3b3466;
+    --iris-slot-bg: rgb(183 154 217 / 10%);
+}

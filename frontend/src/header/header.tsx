@@ -1,6 +1,6 @@
 import { Group, Tooltip } from '@mantine/core';
 import { useMatches } from '@tanstack/react-router';
-import { RefreshCwIcon } from 'lucide-react';
+import { BoxIcon, RefreshCwIcon } from 'lucide-react';
 import type React from 'react';
 import { useSaveInfosScan } from '../data/sdk/save-infos/save-infos.gen';
 import { useSettingsGet } from '../data/sdk/settings/settings.gen';
@@ -9,6 +9,7 @@ import { SettingsSubMenu } from '../settings/settings-sub-menu';
 import { BankList } from '../storage/bank/bank-list';
 import { useTranslate } from '../translate/i18n';
 import { UIButton } from '../ui/form/button/ui-button';
+import { DexIcon, SaveIcon, SettingsIcon } from '../ui/icon/iris-icons';
 import { UISpriteSizingButton } from '../ui/layout/header/sub-header/ui-sprite-sizing-button';
 import { UIHeader } from '../ui/layout/header/ui-header';
 import { UIHeaderItem } from '../ui/layout/header/ui-header-item';
@@ -39,6 +40,7 @@ export const Header: React.FC = () => {
                 to={"/saves"}
                 selected={value === 'saves'}
                 label={t('header.saves')}
+                leftSection={<SaveIcon />}
             >
                 {t('header.saves')}
             </UIHeaderItem>
@@ -48,6 +50,7 @@ export const Header: React.FC = () => {
                 to={"/storage"}
                 selected={value === 'storage'}
                 label={t('header.storage')}
+                leftSection={<BoxIcon />}
             >
                 {t('header.storage')}
             </UIHeaderItem>
@@ -57,6 +60,7 @@ export const Header: React.FC = () => {
                 to={"/pokedex"}
                 selected={value === 'pokedex'}
                 label={t('header.dex')}
+                leftSection={<DexIcon />}
             >
                 {t('header.dex')}
             </UIHeaderItem>
@@ -67,6 +71,7 @@ export const Header: React.FC = () => {
                 to={"/settings"}
                 selected={value === 'settings'}
                 label={t('header.settings')}
+                leftSection={<SettingsIcon />}
             >
                 {t('header.settings')}
             </UIHeaderItem>

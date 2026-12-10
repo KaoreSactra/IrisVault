@@ -69,7 +69,7 @@ svg.lucide {
 
 :root {
   --focus-width: 4px;
-  --focus-color-1: light-dark(var(--mantine-color-primary-7), var(--iris-cyan));
+  --focus-color-1: light-dark(var(--mantine-color-primary-7), var(--iris-gold));
   --focus-color-2: light-dark(var(--mantine-color-primary-4), var(--iris-lilac));
 }
 

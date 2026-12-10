@@ -1,5 +1,6 @@
 import { Group } from '@mantine/core';
-import { ExternalLinkIcon, StarIcon } from 'lucide-react';
+import { ExternalLinkIcon } from 'lucide-react';
+import { StarIcon } from '../icon/iris-icons';
 import { useDragSubmitting } from '../interaction/move/hooks/use-drag-submitting';
 import { useDroppable } from '../interaction/move/hooks/use-droppable';
 import type { UISubHeaderTabsData } from '../layout/header/sub-header/ui-sub-header';

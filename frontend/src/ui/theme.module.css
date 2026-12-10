@@ -21,7 +21,7 @@
     color: inherit;
 }
 
-/* the default opaque fade reads as a dark patch over glass panels: the text itself fades out under the arrows */
+/* the default opaque fade reads as a dark patch over the panels: the text itself fades out under the arrows */
 .scroller .scroller-control {
     background-image: none;
     background-color: transparent;
@@ -41,10 +41,10 @@
 
 .paper.paper-border {
     border-color: var(--iris-glass-border);
-    background-color: color-mix(in srgb, var(--mantine-color-body) 82%, transparent);
+    background-color: var(--iris-glass-bg);
 }
 
-/* dark theme: panels are glass over the aurora */
+/* dark theme: solid panels over the night wash */
 [data-mantine-color-scheme='dark'] .paper.paper-border {
     background-color: var(--iris-glass-bg);
     backdrop-filter: var(--iris-blur);
@@ -65,8 +65,8 @@
 
 .button.button-gradient:not(:disabled, [data-disabled]) {
     /* the gradient spans the transparent border too, otherwise it repeats into it and leaves seams on the sides */
-    background: var(--iris-gradient) border-box;
-    color: var(--iris-on-gradient);
+    background: var(--iris-primary-fill) border-box;
+    color: var(--iris-on-primary);
     border-color: transparent;
 }
 

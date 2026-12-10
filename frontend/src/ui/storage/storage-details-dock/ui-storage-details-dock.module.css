@@ -32,3 +32,17 @@
     position: absolute;
     inset: 0;
 }
+
+/* golden clasp on the main card */
+.ui-storage-details-dock::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: calc(50% - 5px);
+    width: 10px;
+    height: 10px;
+    background: var(--iris-gold);
+    transform: rotate(45deg);
+    z-index: 2;
+    pointer-events: none;
+}

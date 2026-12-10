@@ -1,4 +1,4 @@
-import { SettingsIcon } from 'lucide-react';
+import { SettingsIcon } from '../../icon/iris-icons';
 import type React from 'react';
 import type { UIExpandableTabsData } from '../../expandable-tabs/ui-expandable-tabs';
 import { UISubHeader, type UISubHeaderProps } from '../../layout/header/sub-header/ui-sub-header';

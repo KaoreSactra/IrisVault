@@ -1,30 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg height="128px" viewBox="0 0 128 128" width="128px" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-        <linearGradient id="ring" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#7de3ff"/>
-            <stop offset="0.5" stop-color="#b7a4ff"/>
-            <stop offset="1" stop-color="#ff9fd6"/>
-        </linearGradient>
-        <linearGradient id="petal" x1="64" y1="22" x2="64" y2="62" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#7de3ff"/>
-            <stop offset="1" stop-color="#8a73ea"/>
-        </linearGradient>
-        <linearGradient id="petal-alt" x1="64" y1="22" x2="64" y2="62" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#ff9fd6"/>
-            <stop offset="1" stop-color="#8a73ea"/>
-        </linearGradient>
-    </defs>
-    <circle cx="64" cy="64" r="60" fill="#14122a"/>
-    <circle cx="64" cy="64" r="55" fill="none" stroke="url(#ring)" stroke-width="10"/>
-    <g>
-        <path id="p" d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)"/>
-        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(60 64 64)"/>
-        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)" transform="rotate(120 64 64)"/>
-        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(180 64 64)"/>
-        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal)" transform="rotate(240 64 64)"/>
-        <path d="M64 22 C75 31 77 47 64 60 C51 47 53 31 64 22 Z" fill="url(#petal-alt)" transform="rotate(300 64 64)"/>
-    </g>
-    <circle cx="64" cy="64" r="13" fill="#f6f4ff"/>
-    <circle cx="64" cy="64" r="6" fill="#14122a"/>
+    <rect width="128" height="128" rx="30" fill="#100e26"/>
+    <circle cx="64" cy="64" r="42" fill="#3d2466" stroke="#b79ad9" stroke-width="8"/>
+    <path fill="#c7a252" d="M64 12l7 10-7 10-7-10Z" transform="rotate(0 64 64)"/>
+    <path fill="#c7a252" d="M64 12l7 10-7 10-7-10Z" transform="rotate(90 64 64)"/>
+    <path fill="#c7a252" d="M64 12l7 10-7 10-7-10Z" transform="rotate(180 64 64)"/>
+    <path fill="#c7a252" d="M64 12l7 10-7 10-7-10Z" transform="rotate(270 64 64)"/>
+    <path fill="#fbf9fd" d="M64 36L70.2 57.8L92 64L70.2 70.2L64 92L57.8 70.2L36 64L57.8 57.8Z"/>
 </svg>

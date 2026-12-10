@@ -1,5 +1,6 @@
 import { Alert, Group, type ComboboxItem } from '@mantine/core';
-import { AlertTriangleIcon, CalendarSyncIcon, CheckIcon } from 'lucide-react';
+import { AlertTriangleIcon, CheckIcon } from 'lucide-react';
+import { CalendarSyncIcon } from '../../ui/icon/iris-icons';
 import type React from "react";
 import { useForm, useWatch } from "react-hook-form";
 import type { DexSyncActionInput } from '../../data/sdk/model';

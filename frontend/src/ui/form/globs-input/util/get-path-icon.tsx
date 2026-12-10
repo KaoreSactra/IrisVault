@@ -1,4 +1,5 @@
-import { AsteriskIcon, FileIcon, FolderIcon, FolderRootIcon, NetworkIcon, SaveIcon, UploadIcon } from 'lucide-react';
+import { AsteriskIcon, FileIcon, FolderIcon, FolderRootIcon, NetworkIcon, UploadIcon } from 'lucide-react';
+import { SaveIcon } from '../../../icon/iris-icons';
 import { UIBallIcon } from '../../../icon/ui-ball-icon';
 import { PathUtil } from './path-util';
 

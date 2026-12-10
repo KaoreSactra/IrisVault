@@ -1,5 +1,6 @@
 import { ActionIcon, Divider, Group, Menu, Text, Tooltip } from '@mantine/core';
-import { BackpackIcon, BoxIcon, CalendarSyncIcon, CirclePlusIcon, EllipsisVerticalIcon, SortDescIcon } from 'lucide-react';
+import { BackpackIcon, BoxIcon, CirclePlusIcon, EllipsisVerticalIcon, SortDescIcon } from 'lucide-react';
+import { CalendarSyncIcon } from '../../../icon/iris-icons';
 import React from 'react';
 import type { BoxType } from '../../../../data/sdk/model';
 import { useTranslate } from '../../../../translate/i18n';

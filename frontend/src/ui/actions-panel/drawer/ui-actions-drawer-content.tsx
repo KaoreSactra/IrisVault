@@ -1,5 +1,6 @@
 import { Stack, Text, Timeline } from '@mantine/core';
-import { SaveIcon, ShieldCheckIcon } from 'lucide-react';
+import { ShieldCheckIcon } from 'lucide-react';
+import { SaveIcon } from '../../icon/iris-icons';
 import type React from 'react';
 import { useTranslate } from '../../../translate/i18n';
 import { UIButton } from '../../form/button/ui-button';

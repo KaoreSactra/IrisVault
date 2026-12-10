@@ -11,10 +11,10 @@
 
 /* a valid destination while moving: dashed cyan contour with a soft glow */
 .ui-storage-item-base[data-move-preview="true"] {
-  outline: 2px dashed light-dark(var(--mantine-color-primary-7), color-mix(in srgb, var(--iris-cyan), transparent 25%));
+  outline: 2px dashed light-dark(var(--mantine-color-primary-7), color-mix(in srgb, var(--iris-accent), transparent 25%));
   outline-offset: -2px;
-  background: color-mix(in srgb, var(--iris-cyan), transparent 90%);
-  box-shadow: 0 0 14px color-mix(in srgb, var(--iris-cyan), transparent 75%);
+  background: color-mix(in srgb, var(--iris-accent), transparent 90%);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--iris-accent), transparent 75%);
 }
 
 .ui-storage-item-base[data-disabled="true"] {
@@ -24,7 +24,7 @@
 
 .ui-storage-item-base[data-selected="true"] {
   outline: 2px solid var(--focus-color-1);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--iris-cyan), transparent 65%), 0 0 18px var(--iris-glow);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--iris-accent), transparent 65%), 0 0 18px var(--iris-glow);
 }
 
 .ui-storage-item-base[data-selected="true"]:not([data-disabled="true"]),

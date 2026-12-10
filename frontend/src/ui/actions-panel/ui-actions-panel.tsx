@@ -1,5 +1,6 @@
 import { Button, Card, Divider, Group, OverflowList, Text, Title, Tooltip } from '@mantine/core';
-import { SaveIcon, ShieldCheckIcon, SortDescIcon } from 'lucide-react';
+import { ShieldCheckIcon, SortDescIcon } from 'lucide-react';
+import { SaveIcon } from '../icon/iris-icons';
 import React from 'react';
 import { useTranslate } from '../../translate/i18n';
 import { UIButton } from '../form/button/ui-button';

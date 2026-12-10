@@ -1,5 +1,6 @@
 import { Group, Text, Tooltip } from '@mantine/core';
-import { ChevronLeftIcon, ChevronRightIcon, ScanEyeIcon, StarIcon } from 'lucide-react';
+import { ChevronLeftIcon, ChevronRightIcon, ScanEyeIcon } from 'lucide-react';
+import { StarIcon } from '../icon/iris-icons';
 import React from 'react';
 import { useForm, useWatch } from 'react-hook-form';
 import type { BankDTO, BankView } from '../../data/sdk/model';

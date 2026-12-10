@@ -1,5 +1,6 @@
 import { Card, Divider, Group, SimpleGrid, Stack, Text } from '@mantine/core';
-import { MonitorSmartphoneIcon, PlusIcon, SaveIcon, Trash2Icon } from 'lucide-react';
+import { MonitorSmartphoneIcon, PlusIcon, Trash2Icon } from 'lucide-react';
+import { SaveIcon } from '../../ui/icon/iris-icons';
 import type React from "react";
 import { useFieldArray, useFormContext } from 'react-hook-form';
 import type { FtpConsoleDTO, FtpSaveDTO } from '../../data/sdk/model';

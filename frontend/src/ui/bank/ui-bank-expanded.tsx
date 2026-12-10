@@ -1,5 +1,6 @@
 import { ActionIcon, Divider, Flex, Group, NumberFormatter, Stack, Text } from '@mantine/core';
-import { BoxIcon, ExternalLinkIcon, PenIcon, StarIcon, TrashIcon } from 'lucide-react';
+import { BoxIcon, ExternalLinkIcon, PenIcon, TrashIcon } from 'lucide-react';
+import { StarIcon } from '../icon/iris-icons';
 import React from 'react';
 import { UIBallIcon } from '../icon/ui-ball-icon';
 import { WithControlsIcons } from '../interaction/controls/icons/with-controls-icons';

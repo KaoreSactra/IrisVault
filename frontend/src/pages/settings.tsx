@@ -1,5 +1,5 @@
 import { Center, Group } from '@mantine/core';
-import { SaveIcon } from 'lucide-react';
+import { SaveIcon } from '../ui/icon/iris-icons';
 import React from "react";
 import { FormProvider, useForm } from 'react-hook-form';
 import type { SettingsMutableDTO } from '../data/sdk/model';
